@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Premier Electrical North East Ltd</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="loader" data-loader>
+      <div class="loader-cinema">
+        <span class="loader-line"></span>
+        <div class="loader-title">
+          <span>PREMIER</span>
+          <strong>ELECTRICAL</strong>
+        </div>
+        <span class="loader-line"></span>
+      </div>
+      <p>North East Ltd</p>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" data-view-link="home" aria-label="Premier Electrical North East Ltd home">
+        <span class="brand-icon">PE</span>
+        <span>
+          Premier Electrical
+          <small>North East Ltd</small>
+        </span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#home" data-view-link="home">Home</a>
+        <a href="#services" data-view-link="home">Services</a>
+        <a href="#booking" data-view-link="booking">Book</a>
+      </nav>
+      <a class="header-call" href="#booking" data-view-link="booking">Book Callout</a>
+    </header>
+
+    <main>
+      <section class="view is-active" data-view="home">
+        <section id="home" class="hero reveal">
+          <img src="assets/premier-electrical-hero.png" alt="Premium residential electrician working inside a modern North East home" class="hero-image">
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <p class="eyebrow">Domestic and emergency electrical work</p>
+            <h1>Premier Electrical North East Ltd</h1>
+            <p class="hero-copy">Premium electrical support for urgent faults, consumer units, lighting, sockets, installations, inspections, and safety checks.</p>
+            <div class="hero-actions">
+              <a class="button primary" href="#booking" data-view-link="booking">Book an appointment</a>
+              <a class="button secondary" href="#services">View services</a>
+            </div>
+          </div>
+          <div class="hero-panel">
+            <strong>North East electricians</strong>
+            <span>Modern home electrical service with tidy work, clear scope, and responsive appointment options.</span>
+          </div>
+        </section>
+
+        <section class="trust-strip reveal" aria-label="Service highlights">
+          <div>
+            <strong>Fast appointments</strong>
+            <span>Demo availability for urgent and planned electrical work</span>
+          </div>
+          <div>
+            <strong>Premium finish</strong>
+            <span>Clean installations and respectful domestic service</span>
+          </div>
+          <div>
+            <strong>Clear booking</strong>
+            <span>Select multiple services before confirming a slot</span>
+          </div>
+        </section>
+
+        <section id="services" class="section reveal">
+          <div class="section-heading">
+            <p class="eyebrow">Home electrical care</p>
+            <h2>Electrical services built around safe, reliable homes</h2>
+          </div>
+          <div class="service-grid">
+            <article class="service-card">
+              <span class="service-icon">24</span>
+              <h3>Emergency fault finding</h3>
+              <p>Power loss, tripping circuits, burning smells, damaged sockets, and urgent safety concerns.</p>
+            </article>
+            <article class="service-card">
+              <span class="service-icon">LT</span>
+              <h3>Lighting and sockets</h3>
+              <p>Indoor lighting, outdoor lighting, socket additions, switches, smart upgrades, and tidy repairs.</p>
+            </article>
+            <article class="service-card">
+              <span class="service-icon">CU</span>
+              <h3>Consumer units</h3>
+              <p>Fuse board checks, RCD issues, labelling, protection upgrades, and modern safety improvements.</p>
+            </article>
+            <article class="service-card">
+              <span class="service-icon">OK</span>
+              <h3>Inspection and testing</h3>
+              <p>Electrical safety checks, condition reviews, landlord preparation, and pre-sale advice.</p>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <section id="booking" class="view booking-view" data-view="booking">
+        <div class="booking-hero reveal">
+          <div>
+            <p class="eyebrow">Book Premier Electrical</p>
+            <h2>Choose a date, time, and services</h2>
+            <p>Demo booking calendar with realistic availability for electrical work. Select one or more services for the same visit.</p>
+          </div>
+          <button class="button secondary" type="button" data-view-link="home">Back to home</button>
+        </div>
+
+        <section class="booking-layout reveal" aria-label="Booking form">
+          <div class="calendar-panel">
+            <div class="calendar-head">
+              <button class="icon-button" type="button" data-prev-month aria-label="Previous month">&lsaquo;</button>
+              <strong data-month-label>June 2026</strong>
+              <button class="icon-button" type="button" data-next-month aria-label="Next month">&rsaquo;</button>
+            </div>
+            <div class="weekdays" aria-hidden="true">
+              <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+            </div>
+            <div class="calendar-grid" data-calendar></div>
+          </div>
+
+          <div class="time-panel">
+            <div class="panel-title">
+              <span>Available times</span>
+              <strong data-selected-date>Pick a date</strong>
+            </div>
+            <div class="time-grid" data-times></div>
+          </div>
+
+          <div class="service-panel">
+            <div class="panel-title">
+              <span>Services</span>
+              <strong>Select multiple</strong>
+            </div>
+            <div class="service-options" data-service-options></div>
+            <div class="booking-summary">
+              <span>Appointment summary</span>
+              <strong data-summary>Choose a date, time, and at least one service.</strong>
+              <button class="button primary" type="button" data-confirm disabled>Confirm demo booking</button>
+              <p data-confirmation aria-live="polite"></p>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer reveal">
+      <div>
+        <a class="brand footer-brand" href="#home" data-view-link="home" aria-label="Premier Electrical North East Ltd home">
+          <span class="brand-icon">PE</span>
+          <span>
+            Premier Electrical
+            <small>North East Ltd</small>
+          </span>
+        </a>
+        <p>Premium demo website for domestic electrical callouts, installations, consumer unit work, inspections, and safety-first home support.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#services" data-view-link="home">Services</a>
+        <a href="#booking" data-view-link="booking">Book appointment</a>
+        <a href="#booking" data-view-link="booking">Request callout</a>
+      </div>
+      <div class="footer-note">
+        <strong>Demo only</strong>
+        <span>Add the verified phone number, address, reviews, and live booking integration before launch.</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
